@@ -1,0 +1,122 @@
+[
+  {
+    "file": "Anton-Regular.ttf",
+    "name": "Anton",
+    "turkishOk": true
+  },
+  {
+    "file": "ArchivoBlack-Regular.ttf",
+    "name": "Archiv lack",
+    "turkishOk": true
+  },
+  {
+    "file": "BebasNeue-Regular.ttf",
+    "name": "Beba eue",
+    "turkishOk": true
+  },
+  {
+    "file": "Bungee-Regular.ttf",
+    "name": "Bungee",
+    "turkishOk": true
+  },
+  {
+    "file": "ChakraPetch-Bold.ttf",
+    "name": "Chakr etch",
+    "turkishOk": true
+  },
+  {
+    "file": "Comfortaa-Bold.ttf",
+    "name": "Comfortaa",
+    "turkishOk": true
+  },
+  {
+    "file": "Fredoka-Bold.ttf",
+    "name": "Fredoka",
+    "turkishOk": false
+  },
+  {
+    "file": "Inter-Bold.ttf",
+    "name": "Inter",
+    "turkishOk": true
+  },
+  {
+    "file": "JetBrainsMono-Bold.ttf",
+    "name": "Je rain ono",
+    "turkishOk": true
+  },
+  {
+    "file": "Kanit-Bold.ttf",
+    "name": "Kanit",
+    "turkishOk": true
+  },
+  {
+    "file": "LilitaOne-Regular.ttf",
+    "name": "Lilit ne",
+    "turkishOk": false
+  },
+  {
+    "file": "Lobster-Regular.ttf",
+    "name": "Lobster",
+    "turkishOk": true
+  },
+  {
+    "file": "Montserrat-Bold.ttf",
+    "name": "Montserrat",
+    "turkishOk": true
+  },
+  {
+    "file": "Orbitron-Bold.ttf",
+    "name": "Orbitron",
+    "turkishOk": false
+  },
+  {
+    "file": "Oswald-Bold.ttf",
+    "name": "Oswald",
+    "turkishOk": true
+  },
+  {
+    "file": "Pacifico-Regular.ttf",
+    "name": "Pacifico",
+    "turkishOk": true
+  },
+  {
+    "file": "PlayfairDisplay-Bold.ttf",
+    "name": "Playfai isplay",
+    "turkishOk": true
+  },
+  {
+    "file": "Poppins-Bold.ttf",
+    "name": "Poppins",
+    "turkishOk": true
+  },
+  {
+    "file": "PressStart2P-Regular.ttf",
+    "name": "Pres tart2P",
+    "turkishOk": true
+  },
+  {
+    "file": "Roboto-Bold.ttf",
+    "name": "Roboto",
+    "turkishOk": true
+  },
+  {
+    "file": "Rubik-Bold.ttf",
+    "name": "Rubik",
+    "turkishOk": true
+  },
+  {
+    "file": "RussoOne-Regular.ttf",
+    "name": "Russ ne",
+    "turkishOk": true
+  },
+  {
+    "file": "TitanOne-Regular.ttf",
+    "name": "Tita ne",
+    "turkishOk": false
+  },
+  {
+    "file": "Ubuntu-Bold.ttf",
+    "name": "Ubuntu",
+    "turkishOk": true
+  }
+]

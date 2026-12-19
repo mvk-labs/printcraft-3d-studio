@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrintCraft 3D Studio</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./node_modules/three/build/three.module.js",
+        "three/addons/": "./src/vendor/three-jsm/",
+        "opentype.js": "./node_modules/opentype.js/dist/opentype.module.js",
+        "fflate": "./node_modules/fflate/esm/browser.js"
+      }
+    }
+  </script>
+  <script src="./node_modules/qrcode-generator/qrcode.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar-nav">
+      <div class="brand">
+        <img src="./assets/icon.png" alt="PrintCraft 3D" class="brand-icon" />
+        <div>
+          <div class="brand-title">PrintCraft 3D</div>
+          <div class="brand-sub" id="brandSub">Açık Kaynak Stüdyo</div>
+        </div>
+      </div>
+
+      <div class="nav-label" id="navLabel">Araçlar</div>
+      <nav class="tool-list" id="toolList"></nav>
+
+      <div class="sidebar-footer">
+        <div class="lang-switch">
+          <button type="button" class="lang-btn active" data-lang="tr">TR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <div class="license-pill">MIT · Open Source</div>
+      </div>
+    </aside>
+
+    <section class="inspector-panel">
+      <div class="inspector-header">
+        <div>
+          <h1 id="toolTitle">-</h1>
+          <p id="toolDesc">-</p>
+        </div>
+        <label class="btn-ghost btn-sm upload-font-btn" title="Özel .ttf / .otf font yükle">
+          <span id="uploadFontLabel">+ Font</span>
+          <input type="file" id="globalFontInput" accept=".ttf,.otf" hidden />
+        </label>
+      </div>
+      <div class="inspector-body" id="controlsContainer"></div>
+    </section>
+
+    <main class="viewport-stage">
+      <header class="viewport-topbar">
+        <div class="stats-bar">
+          <span class="stat-chip" id="dimsChip">— × — × — mm</span>
+          <span class="stat-chip" id="partsChip">0 Parça</span>
+          <span class="status-text" id="statusText">Hazır</span>
+        </div>
+        <div class="toolbar-actions">
+          <button type="button" class="btn-ghost" id="btnWireframe">Tel Kafes</button>
+          <button type="button" class="btn-ghost" id="btnResetCam">Kamerayı Sıfırla</button>
+          <button type="button" class="btn-secondary" id="btnExportStl">STL İndir</button>
+          <button type="button" class="btn-primary" id="btnExport3mf">3MF İndir (Çok Renkli)</button>
+        </div>
+      </header>
+      <div class="canvas-wrap" id="viewportContainer"></div>
+      <div class="viewport-hint" id="viewportHint">
+        Sol tık: Döndür · Sağ tık: Kaydır · Tekerlek: Yakınlaş · Z=0 baskı tablası (256×256 mm)
+      </div>
+    </main>
+  </div>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
